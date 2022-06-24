@@ -8,10 +8,10 @@ TODO:
 
 * Improve NMI for synthetic data. We should get a NMI above 0.9. A "hack" might be to increase N of the network however, we should investigate other solutions.
 * Finalise codebase as a complete product:
-...* Collect all classes in a primary class that allows for a sklearn-like use.
-...* Streamline the Visualisation class so everything works for all models + Add features.
-...* Add broader label functionality.
-...* Ensure inheritance consistency. 
-...* CUDA support for dense kernel representation (Jaccard etc.).
-...* Publish codebase as a pip installable package (seems easy enough).
-...* Write documentation - eg. a readthedocs.io page.
+1. Collect all classes in a primary class that allows for a sklearn-like use.
+2. Streamline the Visualisation class so everything works for all models + Add features.
+3. Add broader label functionality.
+4. Ensure inheritance consistency. 
+5. CUDA support for dense kernel representation (Jaccard etc.).
+6. Publish codebase as a pip installable package (seems easy enough).
+7. Write documentation - eg. a readthedocs.io page.
