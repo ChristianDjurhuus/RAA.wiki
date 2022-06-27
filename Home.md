@@ -6,6 +6,8 @@ TODO:
 * Write more general motivation targeted to people outside the Graph representation learning field.
 * Train RAA on AA+LDM embeddings on YouTube dataset.
 
+* Train AA+LDM with random effects; include in ldm and do AA on embeddings only
+
 * Improve NMI for synthetic data. We should get a NMI above 0.9. A "hack" might be to increase N of the network however, we should investigate other solutions.
 * Finalise codebase as a complete product:
 1. Collect all classes in a primary class that allows for a sklearn-like use.
